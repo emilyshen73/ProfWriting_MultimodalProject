@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="The Burden of Choice — an interactive exploration of reproductive genetic selection, autonomy, and the freedom not to optimize.">
+  <title>The Burden of Choice</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-phase="commercial">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="header-meta">
+      <span id="section-label">An interactive essay</span>
+      <button class="plain-button" id="contents-button" type="button" aria-controls="contents-panel" aria-expanded="false">Content</button>
+    </div>
+  </header>
+
+  <div class="reading-progress" aria-hidden="true"><span id="progress-bar"></span></div>
+  <main id="main" tabindex="-1"></main>
+
+  <aside class="contents-panel" id="contents-panel" aria-hidden="true" aria-label="Content">
+    <div class="contents-head">
+      <h2>Content</h2>
+      <button class="icon-button" id="contents-close" type="button" aria-label="Close content">×</button>
+    </div>
+    <nav id="contents-nav" aria-label="Article pages"></nav>
+  </aside>
+  <div class="panel-scrim" id="panel-scrim" hidden></div>
+
+  <dialog class="consent-dialog" id="consent-dialog" aria-labelledby="consent-title">
+    <form method="dialog" id="consent-form">
+      <div class="consent-warning">
+        <span class="warning-sign" aria-hidden="true">!</span>
+        <div><p class="eyebrow">Important information</p><h2 id="consent-title">Before you continue</h2></div>
+      </div>
+      <p>Your child’s future is a deeply personal decision. Please review the following information before proceeding with your genetic consultation.</p>
+      <div class="consent-details">
+        <details>
+          <summary>Understanding genetic uncertainty</summary>
+          <p>Genetic selection cannot guarantee particular outcomes. Complex human characteristics are influenced by numerous genetic variants, environmental factors, and interactions between them.</p>
+        </details>
+        <details>
+          <summary>Understanding the selection process</summary>
+          <p>Our fictional service compares embryos created through in vitro fertilization (IVF). Your preferences guide the selection of existing embryos rather than directly modifying their DNA. Not all combinations of characteristics may be available.</p>
+        </details>
+        <details>
+          <summary>Understanding irreversibility</summary>
+          <p>Unlike many decisions you will make throughout parenthood, the choice of which embryo to transfer cannot be retrospectively changed after your child is born.</p>
+        </details>
+      </div>
+      <label class="consent-check"><input id="consent-check" type="checkbox"> <span>I understand the limitations and lasting implications of genetic selection.</span></label>
+      <div class="dialog-actions">
+        <button class="button secondary" value="cancel" type="submit">Return</button>
+        <button class="button primary" id="consent-continue" value="default" type="submit" disabled>Continue to consultation</button>
+      </div>
+      <p class="microcopy">Scientific context: <a href="https://www.asrm.org/practice-guidance/ethics-opinions/use-of-preimplantation-genetic-testing-for-polygenic-disorders-pgt-p-an-ethics-committee-opinion-2026/" target="_blank" rel="noreferrer">ASRM Ethics Committee opinion on PGT-P</a>.</p>
+    </form>
+  </dialog>
+
+  <noscript><p class="noscript">This interactive essay requires JavaScript. Please enable it to continue.</p></noscript>
+  <script src="app.js"></script>
+</body>
+</html>
+
